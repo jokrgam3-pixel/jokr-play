@@ -1,0 +1,35 @@
+{
+    "name": "JOKR",
+    "short_name": "JOKR",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0F0C14",
+    "theme_color": "#FF4D6D",
+    "description": "Rejoins une partie JOKR directement depuis ton navigateur, sans télécharger l'appli !",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
